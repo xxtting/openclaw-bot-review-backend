@@ -1,0 +1,52 @@
+{
+  "tableName": "龙虾军团任务表",
+  "appToken": "W0Khbl3ScaL6lQsle06ckfCknj6",
+  "tableId": "tblehLPjqEv0T3om",
+  "url": "https://ecnply9qyhk9.feishu.cn/base/W0Khbl3ScaL6lQsle06ckfCknj6",
+  "fields": {
+    "primary": {
+      "field_id": "fld6nwPU0D",
+      "field_name": "龙虾军团任务表",
+      "type": "Text"
+    },
+    "taskId": {
+      "field_id": "fldnkin5rI",
+      "type": "Text"
+    },
+    "title": {
+      "field_id": "fldp0AewQ4",
+      "type": "Text"
+    },
+    "description": {
+      "field_id": "fldOo9SZOM",
+      "type": "Text"
+    },
+    "assignee": {
+      "field_id": "fldwBpwg0K",
+      "type": "Text"
+    },
+    "reviewer": {
+      "field_id": "fld75CXhoW",
+      "type": "Text"
+    },
+    "progress": {
+      "field_id": "fldvTLoP1N",
+      "type": "Number"
+    },
+    "legionId": {
+      "field_id": "fldwEWqSLR",
+      "type": "Text"
+    },
+    "createdAt": {
+      "field_id": "fldFlHeNNF",
+      "type": "DateTime"
+    },
+    "updatedAt": {
+      "field_id": "fldlitIUU0",
+      "type": "DateTime"
+    }
+  },
+  "notes": {
+    "statusField": "SingleSelect类型未成功创建，需手动添加status字段，选项：pending, in_progress, review, done"
+  }
+}

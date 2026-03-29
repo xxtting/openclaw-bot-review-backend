@@ -1,0 +1,36 @@
+{
+  "name": "OpenClaw-bot-review",
+  "version": "1.0.0",
+  "description": "OpenClaw Bot Review Backend - 全新架构重构",
+  "author": "创博数字科技 - 开发部",
+  "contributors": [
+    {
+      "name": "凌霄",
+      "role": "开发主管"
+    },
+    {
+      "name": "核芯",
+      "role": "后端工程师"
+    }
+  ],
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "openclaw",
+    "bot",
+    "review",
+    "backend",
+    "api"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
